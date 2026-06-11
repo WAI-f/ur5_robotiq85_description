@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="ur5_robotiq_85">
+  <xacro:arg name="joint_limited" default="true"/>
+  <xacro:arg name="gripper_mount_xyz" default="0 0 0"/>
+  <xacro:arg name="gripper_mount_rpy" default="0 -1.57079632679 1.57079632679"/>
+
+  <xacro:include filename="$(find ur5_description)/urdf/ur5.urdf.xacro" />
+  <xacro:include filename="$(find robotiq_85_description)/urdf/robotiq_85_gripper.urdf.xacro" />
+
+  <xacro:ur5_robot prefix="" joint_limited="$(arg joint_limited)"/>
+
+  <link name="world"/>
+  <joint name="world_joint" type="fixed">
+    <parent link="world"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Direct mount: original robotiq_coupler link and 8 mm height are omitted. -->
+  <xacro:robotiq_85_gripper prefix="" parent="tool0">
+    <origin xyz="$(arg gripper_mount_xyz)" rpy="$(arg gripper_mount_rpy)"/>
+  </xacro:robotiq_85_gripper>
+</robot>

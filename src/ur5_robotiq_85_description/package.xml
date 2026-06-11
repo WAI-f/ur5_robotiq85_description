@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ur5_robotiq_85_description</name>
+  <version>0.1.0</version>
+  <description>Combined URDF/Xacro description for the UR5 arm with a directly mounted Robotiq 2F-85 gripper.</description>
+
+  <maintainer email="fwg@example.com">fwg</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>urdf</exec_depend>
+  <exec_depend>ur5_description</exec_depend>
+  <exec_depend>robotiq_85_description</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
