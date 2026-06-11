@@ -17,7 +17,7 @@ git clone git@github.com:WAI-f/ur5_robotiq85_description.git
 ```
 2. 编译代码
 ```
-cd ur_robotiq_realsense_description
+cd ur5_robotiq85_description
 colcon build
 ```
 
@@ -28,11 +28,11 @@ source install setup.bash
 ```
 - 可视化urdf
 ```
-ros2 launch ur5_robotiq85_rsd455_description display.launch.py
+ros2 launch ur5_robotiq_85_description view_ur5_robotiq_85.launch.py
 ```
 ![rviz查看urdf](pic/rviz_view.png)
 
 ### 说明
-1. ur直接使用的是Universal_Robots_ROS2_Description仓库源码，分支是jazzy，可以根据使用ros2版本做调整
-2. robotiq仓库包含多个ros2 packages，但是这里只将robotiq_description包单独拿出来做编译，这个package包含了robotiq urdf的定义
-3. realsense仓库也包含多个ros2 package，这里只用了realsense2_description
+1. ur5 description在官方提供的URDF基础上做了一定的简化
+2. robotiq2f_85 description在官方提供的URDF基础上做了一定的简化
+3. ur5_robotiq_85_description将ur5、robotiq2f_85连接到一起，并支持可视化
