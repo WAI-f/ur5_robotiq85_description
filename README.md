@@ -1,5 +1,8 @@
 ## 搭建UR5+robotiq2f_85 URDF
 
+### update
+1. remove ee_link
+
 ### 环境配置
 1. 系统环境配置
 - ubuntu24.04
@@ -13,7 +16,7 @@
 ### 编译
 1. 下载当前仓库代码
 ```
-git clone git@github.com:WAI-f/ur5_robotiq85_description.git
+git clone -b v0.0.2 git@github.com:WAI-f/ur5_robotiq85_description.git
 ```
 2. 编译代码
 ```
