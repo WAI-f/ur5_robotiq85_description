@@ -1,5 +1,8 @@
 ## 搭建UR5+robotiq2f_85 URDF
 
+### update
+1. remove ee_link
+
 ### 环境配置
 1. 系统环境配置
 - ubuntu24.04
